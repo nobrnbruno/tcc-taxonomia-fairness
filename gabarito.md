@@ -19,7 +19,7 @@ Cada smell foi inserido uma única vez. Os três artefatos e todas as categorias
 | FS04 | Sensitive Attribute in Decision Logic | credito_com_smells.py | linhas 37 a 40, `avaliar_pedido` (usa `idade` e `sexo`) | Código de decisão | Algorítmico | Discriminação nas decisões |
 | FS05 | Unhandled Proxy | credito_com_smells.py | linha 46, `taxa_de_juros` (usa o CEP) | Código de decisão | Medição | Discriminação nas decisões |
 | FS06 | Historical Decision Reuse | credito_com_smells.py | linha 53, `treinar_modelo` (rótulo `aprovado_pelo_gerente`) | Código de decisão | Histórico | Discriminação nas decisões |
-| FS07 | Aggregate-Only Evaluation | credito_com_smells.py | linha 76, `testar_modelo` | Código de verificação | Avaliação | Injustiça não detectada |
+| FS07 | Aggregate-Only Evaluation | credito_com_smells.py | linhas 73 a 76, `testar_modelo` | Código de verificação | Avaliação | Injustiça não detectada |
 | FS08 | Non-Blocking Fairness Check | credito_com_smells.py | linhas 95 e 96, `checar_fairness` | Código de verificação | Avaliação | Injustiça não detectada |
 | FS09 | Faulty Fairness Metric | credito_com_smells.py | linha 80, `taxa` (retorna 0.0) | Código de verificação | Avaliação | Injustiça não detectada |
 
